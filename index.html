@@ -1,0 +1,106 @@
+<!-- Welcome Screen -->
+<div class="welcome-screen" id="welcomeScreen">
+    <div class="welcome-content">
+        <h1 class="welcome-title">CinemaVibe</h1>
+        <p class="welcome-subtitle">Discover, Rate & Review Amazing Movies</p>
+        <button class="welcome-button" onclick="enterApp()">
+            <i class="fas fa-play"></i> Enter Cinema
+        </button>
+    </div>
+</div>
+
+<!-- Main Application -->
+<div class="app-container" id="appContainer">
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🎬 CinemaVibe</div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#movies" class="nav-link">Movies</a>
+                <a href="#recommended" class="nav-link">Recommended</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="main-title">Movie Review Platform</h1>
+        <p class="subtitle">Explore the world of cinema with ratings, reviews, and recommendations</p>
+    </div>
+
+    <!-- Search Section -->
+    <div class="search-section">
+        <div class="search-container">
+            <input type="text" class="search-input" id="searchInput" placeholder="Search for movies...">
+            <button class="search-button" onclick="searchMovies()">
+                <i class="fas fa-search"></i> Search
+            </button>
+        </div>
+    </div>
+
+    <!-- Movies Section -->
+    <div class="movies-section">
+        <h2 class="section-title" id="moviesTitle">Featured Movies</h2>
+        <div class="movies-grid" id="moviesGrid">
+            <div class="loading">
+                <div class="spinner"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recommended Movies -->
+    <div class="recommended-section" id="recommendedSection">
+        <h2 class="section-title">Recommended For You</h2>
+        <div class="movies-grid" id="recommendedGrid"></div>
+    </div>
+</div>
+
+<!-- Feedback Modal -->
+<div class="modal" id="feedbackModal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeFeedbackModal()">&times;</button>
+        <h2>Share Your Feedback</h2>
+        <form class="feedback-form" id="feedbackForm">
+            <div class="form-group">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-input" id="feedbackName" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-input" id="feedbackEmail" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Category</label>
+                <select class="form-select" id="feedbackCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="bug">Bug Report</option>
+                    <option value="feature">Feature Request</option>
+                    <option value="general">General Feedback</option>
+                    <option value="review">Movie Review</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Message</label>
+                <textarea class="form-textarea" id="feedbackMessage" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="submit-feedback-btn">
+                <i class="fas fa-paper-plane"></i> Submit Feedback
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- Floating Action Button -->
+<button class="fab" onclick="openFeedbackModal()" title="Give Feedback">
+    <i class="fas fa-comment"></i>
+</button>
+
+<!-- Include Font Awesome for icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<!-- Include CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Include JavaScript -->
+<script src="script.js"></script>
